@@ -22,7 +22,7 @@ from langchain_community.vectorstores import FAISS
 # ---------------------------------------------------------------------------
 st.set_page_config(
     page_title="Tower Site Field-Engineer Assistant",
-    page_icon="📡",
+    page_icon="",
     layout="wide",
 )
 
