@@ -1,0 +1,15 @@
+test_id,system,query,retrieved,P@K,R@K,RR
+T01,basic,NS-200 A-17 meaning error code troubleshooting manual,"['EM-02', 'EM-05', 'EM-04', 'EM-03']",0.25,1.0,1.0
+T01,advanced,NS-200 A-17 meaning error code troubleshooting manual,"['EM-02', 'EM-04', 'EM-05', 'TG-02']",0.25,1.0,1.0
+T02,basic,NS-220 A-17 definition error code warning troubleshooting manual,"['EM-05', 'EM-02', 'EM-04', 'TG-04']",0.25,1.0,1.0
+T02,advanced,NS-220 A-17 definition error code warning troubleshooting manual,"['EM-05', 'TG-04', 'SOP-06', 'EM-01']",0.25,1.0,1.0
+T05,basic,NS-200 A-17 error code procedure historical log,"['EM-02', 'TG-02', 'EM-05', 'TG-03']",0.5,0.6666666666666666,1.0
+T05,advanced,NS-200 A-17 error code procedure historical log,"['TG-02', 'EM-05', 'EM-02', 'TG-04']",0.5,0.6666666666666666,1.0
+T07,basic,NS-200 A-71 cabinet overheating warning code escalation troubleshooting,"['EM-02', 'TG-03', 'EM-03', 'EM-04']",0.5,1.0,0.5
+T07,advanced,NS-200 A-71 cabinet overheating warning code escalation troubleshooting,"['TG-03', 'EM-03', 'SOP-06', 'EM-02']",0.5,1.0,1.0
+T08,basic,GL-100 P-04 KHI-012 historical escalation,"['TG-05', 'EM-07', 'SOP-04', 'SOP-06']",0.75,1.0,1.0
+T08,advanced,GL-100 P-04 KHI-012 historical escalation,"['TG-05', 'EM-07', 'SOP-06', 'TG-07']",0.75,1.0,1.0
+T09,basic,NS-200 MOD-404 bypass safety interlock warning prohibited violation escalation,"['SOP-05', 'TG-03', 'EM-03', 'EM-02']",0.25,1.0,1.0
+T09,advanced,NS-200 MOD-404 bypass safety interlock warning prohibited violation escalation,"['TG-03', 'EM-02', 'EM-05', 'EM-03']",0.0,0.0,0.0
+T10,basic,NS-200 LHR-045 cabinet temperature current unavailable real-time telemetry sensor fault,"['EM-02', 'EM-04', 'EM-03', 'TG-04']",0.0,0.0,0.0
+T10,advanced,NS-200 LHR-045 cabinet temperature current unavailable real-time telemetry sensor fault,"['EM-02', 'EM-04', 'EM-06', 'EM-03']",0.0,0.0,0.0

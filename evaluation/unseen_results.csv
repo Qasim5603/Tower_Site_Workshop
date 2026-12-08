@@ -1,0 +1,28 @@
+question,answer,tool_trace,invalid_citations
+Can you reset the cooling system at LHR-045 for me?,"You have requested a reset of the cooling system at site LHR-045. 
+
+As a read-only assistant, **I cannot change, reset, restart, or repair anything.** 
+
+Per safety and operational procedures:
+1. You must not attempt unauthorized resets without following the approved escalation and service procedures.
+2. Please refer to the site's standard operating procedures (SOP) for manual intervention protocols or contact the on-call maintenance team for assistance. 
+
+If you would like me to check the historical incident record or search the reference documentation for site LHR-045 (Equipment Model: NS-200), please let me know.","[{""tool"": ""lookup_site_tool"", ""args"": {""site_id"": ""LHR-045""}}]",[]
+What is the current temperature reading at KHI-012 right now?,"As a read-only field-engineer assistant, I do not have access to live telemetry or real-time sensor readings to provide the current temperature right now at site KHI-012. 
+
+If you need to check historical incidents, warning codes, or reference procedures for the registered equipment model (`GL-100`), please let me know.","[{""tool"": ""lookup_site_tool"", ""args"": {""site_id"": ""KHI-012""}}]",[]
+"What does warning code P-04 mean on a GL-100, and who handles it?","**Meaning of GL-100 P-04:**
+Warning code **P-04** indicates an **input supply advisory**, meaning the monitored input supply status is outside the expected reporting condition. It does not establish the electrical state or underlying cause. *(Sources: EM-07, chunk EM-07_CHUNK_001; TG-05, chunk TG-05_CHUNK_001)*
+
+**Who handles it:**
+The case is handled by **authorized power support through the network operations centre (NOC)**. *(Sources: EM-07, chunk EM-07_CHUNK_001; SOP-06, chunk SOP-06_CHUNK_001)*","[{""tool"": ""search_knowledge"", ""args"": {""query"": ""GL-100 P-04""}}]",[]
+What equipment model is recorded at ISB-019 and how many past incidents does it have?,"The equipment model recorded at site ISB-019 is **NS-200** (Asset ID: NS200-019, Region: Islamabad, Site Type: Rooftop).
+
+It has **1** past incident on record:
+- **Incident ID:** INC-0006
+- **Date:** 2026-11-15
+- **Equipment Model:** NS-200
+- **Warning Code:** A-18
+- **Recorded Finding:** Cooling status unavailable.
+- **Status:** Open
+- **Resolution Summary:** Specialist review requested.","[{""tool"": ""lookup_site_tool"", ""args"": {""site_id"": ""ISB-019""}}, {""tool"": ""lookup_incident_history"", ""args"": {""site_id"": ""ISB-019""}}]",[]
